@@ -1,4 +1,4 @@
-Using `rainly` to deploy to AppVeyor is as easy as creating a webhook on the AppVeyor website (or using the `appveyor.yml` and sending it to rainly.)
+Using `rainly` to receive webhooks from AppVeyor is as easy as creating a webhook on the AppVeyor website (or using the `appveyor.yml` and sending it to rainly.)
 
 Steps:
 
